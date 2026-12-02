@@ -1,0 +1,1 @@
+Pon aqui las fotos nuevas (JPG, PNG o WebP) y ejecuta:  python _src/add_photos.py

@@ -1,0 +1,95 @@
+[
+ {
+  "slug": "weddings",
+  "name": "Weddings",
+  "short": "Your day, customized in every detail",
+  "image": "assets/img/services/01.webp",
+  "alt": "A couple embracing in the white-and-gold Atrium",
+  "where": null,
+  "form_type": "Wedding",
+  "cta": "Plan your wedding",
+  "text": "Weddings at Crystal Plaza are a magical and memorable experience. Our dedicated team will help you customize every aspect of your special day for a truly unique celebration."
+ },
+ {
+  "slug": "kosher-weddings",
+  "name": "Kosher Weddings",
+  "short": "Alpine Glatt Kosher, rabbi-supervised",
+  "image": "assets/img/services/02.webp",
+  "alt": "A couple kissing beneath a white floral chuppah on the terrace",
+  "where": null,
+  "form_type": "Wedding",
+  "cta": "Plan a kosher wedding",
+  "text": "Crystal Plaza has an on-premise dedicated kitchen, strictly used for our Alpine Glatt Kosher catering. Our full-service catering experience is rabbi-supervised, where they work closely with our head chef and kitchen staff to ensure all food and operations are fit for kosher consumption."
+ },
+ {
+  "slug": "south-asian-weddings",
+  "name": "South Asian Weddings",
+  "short": "Historic elegance for cultural traditions",
+  "image": "assets/img/services/03.webp",
+  "alt": "A South Asian wedding couple beneath a floral canopy",
+  "where": "The Atrium",
+  "form_type": "Wedding",
+  "cta": "Plan a South Asian wedding",
+  "text": "Crystal Plaza in Livingston, NJ, is a premier venue for South Asian weddings, offering a blend of historic elegance and modern luxury tailored to cultural traditions."
+ },
+ {
+  "slug": "mitzvahs",
+  "name": "Bar & Bat Mitzvahs",
+  "short": "From the ceremony to the reception",
+  "image": "assets/img/services/04.webp",
+  "alt": "Guests dancing under colored lights in the Grand Ballroom",
+  "where": "The Grand Ballroom",
+  "form_type": "Bar/Bat Mitzvah",
+  "cta": "Plan a mitzvah",
+  "text": "Bar and Bat Mitzvahs are extraordinary celebrations that honor tradition and mark a significant milestone in a young person’s life. Our experienced team will assist in creating a personalized and meaningful event, from the religious ceremony to the lively reception, making it an unforgettable experience for the entire family."
+ },
+ {
+  "slug": "sweet-16s",
+  "name": "Sweet 16s",
+  "short": "From the grand entrance to the dance floor",
+  "image": "assets/img/services/05.webp",
+  "alt": "A crowd dancing beneath the ballroom chandeliers in violet light",
+  "where": "The Grand Ballroom",
+  "form_type": "Other",
+  "cta": "Plan a Sweet 16",
+  "text": "Your Sweet 16 is a momentous occasion, and we’re here to make it truly special. From the grand entrance to the energetic dance floor, our team will help you create a celebration that reflects your unique style and personality. Whether you envision an elegant ballroom affair or a trendy lounge vibe, every detail will be meticulously planned to ensure an evening filled with joy, laughter, and cherished memories."
+ },
+ {
+  "slug": "corporate",
+  "name": "Corporate Functions",
+  "short": "Meetings, events and fundraisers",
+  "image": "assets/img/services/06.webp",
+  "alt": "Guests gathered in the leather-furnished lounge of The Vault",
+  "where": "The Vault",
+  "form_type": "",
+  "cta": "Plan a corporate event",
+  "text": "Host your next corporate function at Crystal Plaza, where professionalism meets elegance. Whether you're planning a business meeting, corporate event, or nonprofit fundraiser, our refined spaces and attentive team ensure a seamless experience. From tailored seating to exceptional catering, every detail is handled with care to leave a lasting impression on your guests and support your goals."
+ },
+ {
+  "slug": "celebrations",
+  "name": "Celebrations",
+  "short": "Anniversaries, showers, graduations",
+  "image": null,
+  "form_type": "Other",
+  "cta": "Tell us your vision",
+  "text": "As an event venue, we also celebrate various occasions of all sizes, including anniversaries, showers, graduation parties, engagements, retirement parties, and so much more. Our team ensures that each event is unforgettable and perfectly executed. Just tell us your vision, and we’ll create an event that’s truly special."
+ },
+ {
+  "slug": "film-television",
+  "name": "Film & Television Production",
+  "short": "A cinematic backdrop, handled with discretion",
+  "image": null,
+  "form_type": "Film/TV Shoot",
+  "cta": "Inquire about a shoot",
+  "text": "Bring your film or television production to life at Crystal Plaza. With our stunning interiors, versatile spaces, and timeless architecture, the venue offers a cinematic backdrop that’s both elegant and adaptable. Our experienced team ensures a smooth production experience, accommodating everything from location scouting to on-site logistics with professionalism and discretion."
+ },
+ {
+  "slug": "more",
+  "name": "& More",
+  "short": "Brand activations, launches, photo shoots",
+  "image": null,
+  "form_type": "Other",
+  "cta": "Start an inquiry",
+  "text": "Crystal Plaza is the perfect setting for any occasion. From brand activations and product launches to photo shoots and private celebrations, our versatile spaces and dedicated team bring every vision to life with style, ease, and exceptional service."
+ }
+]

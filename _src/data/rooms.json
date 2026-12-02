@@ -1,0 +1,506 @@
+[
+ {
+  "slug": "ballroom",
+  "name": "Grand Ballroom",
+  "hero": "assets/img/ballroom/03.webp",
+  "hero_alt": "The Grand Ballroom set for dinner beneath crystal chandeliers and a gold-detailed ceiling",
+  "cover": "assets/img/venue/01.webp",
+  "cover_alt": "The Grand Ballroom from above: round marble dance floor and candlelit tables",
+  "tally": {
+   "size": "5,000 sq ft",
+   "guests": "350",
+   "where": "Overlooks the gardens"
+  },
+  "summary": "The magnificence of Crystal Plaza is best captured in our Grand Ballroom. Our spacious 5,000 sq. ft. ballroom is perfect for hosting an event with up to 350 guests.",
+  "body": [
+   "The magnificence of Crystal Plaza is best captured in our Grand Ballroom. Our spacious 5,000 sq. ft. ballroom is perfect for hosting an event with up to 350 guests.",
+   "Within the glamorous room, you’ll find over 30 crystal chandeliers adorning the ceilings and walls, a gold detailed ceiling, ornate columns along the walls, a round white marble dance floor, and floor-to-ceiling glass windows overlooking the garden."
+  ],
+  "images": [
+   {
+    "src": "assets/img/ballroom/01.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "Grand Ballroom, photograph 1"
+   },
+   {
+    "src": "assets/img/ballroom/02.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "Grand Ballroom, photograph 2"
+   },
+   {
+    "src": "assets/img/ballroom/03.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "Grand Ballroom, photograph 3"
+   },
+   {
+    "src": "assets/img/ballroom/04.webp",
+    "w": 1078,
+    "h": 729,
+    "alt": "Grand Ballroom, photograph 4"
+   },
+   {
+    "src": "assets/img/ballroom/05.webp",
+    "w": 1024,
+    "h": 768,
+    "alt": "Grand Ballroom, photograph 5"
+   },
+   {
+    "src": "assets/img/ballroom/06.webp",
+    "w": 1215,
+    "h": 1600,
+    "alt": "Grand Ballroom, photograph 6"
+   },
+   {
+    "src": "assets/img/ballroom/07.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "Grand Ballroom, photograph 7"
+   },
+   {
+    "src": "assets/img/ballroom/08.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "Grand Ballroom, photograph 8"
+   },
+   {
+    "src": "assets/img/ballroom/09.webp",
+    "w": 1096,
+    "h": 716,
+    "alt": "Grand Ballroom, photograph 9"
+   },
+   {
+    "src": "assets/img/ballroom/10.webp",
+    "w": 769,
+    "h": 1024,
+    "alt": "Grand Ballroom, photograph 10"
+   },
+   {
+    "src": "assets/img/ballroom/11.webp",
+    "w": 1086,
+    "h": 723,
+    "alt": "Grand Ballroom, photograph 11"
+   },
+   {
+    "src": "assets/img/ballroom/12.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "Grand Ballroom, photograph 12"
+   }
+  ]
+ },
+ {
+  "slug": "gardens",
+  "name": "The Gardens",
+  "hero": "assets/img/gardens/01.webp",
+  "hero_alt": "The gardens of Crystal Plaza in bloom",
+  "cover": "assets/img/venue/02.webp",
+  "cover_alt": "A couple kissing beneath the flower-covered gazebo in the Gardens",
+  "tally": {
+   "size": "5 acres",
+   "guests": "350",
+   "where": "Outdoors, with gazebo"
+  },
+  "summary": "Crystal Plaza’s well-manicured Gardens create a picturesque setting for any event. Set on 5 acres, our immaculate gardens can host gatherings of up to 350 people.",
+  "body": [
+   "Crystal Plaza’s well-manicured Gardens create a picturesque setting for any event. Set on 5 acres, our immaculate gardens can host gatherings of up to 350 people and offer a gazebo that can serve as a focal point or ceremony space.",
+   "The gardens are adorned with stunning street lamps imported from Italy and gorgeous flowers that bloom throughout the spring and summer."
+  ],
+  "images": [
+   {
+    "src": "assets/img/gardens/01.webp",
+    "w": 1500,
+    "h": 1000,
+    "alt": "The Gardens, photograph 1"
+   },
+   {
+    "src": "assets/img/gardens/02.webp",
+    "w": 724,
+    "h": 1086,
+    "alt": "The Gardens, photograph 2"
+   },
+   {
+    "src": "assets/img/gardens/03.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "The Gardens, photograph 3"
+   },
+   {
+    "src": "assets/img/gardens/04.webp",
+    "w": 724,
+    "h": 1086,
+    "alt": "The Gardens, photograph 4"
+   },
+   {
+    "src": "assets/img/gardens/05.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "The Gardens, photograph 5"
+   },
+   {
+    "src": "assets/img/gardens/06.webp",
+    "w": 724,
+    "h": 1086,
+    "alt": "The Gardens, photograph 6"
+   },
+   {
+    "src": "assets/img/gardens/07.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "The Gardens, photograph 7"
+   },
+   {
+    "src": "assets/img/gardens/08.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "The Gardens, photograph 8"
+   },
+   {
+    "src": "assets/img/gardens/09.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "The Gardens, photograph 9"
+   },
+   {
+    "src": "assets/img/gardens/10.webp",
+    "w": 724,
+    "h": 1086,
+    "alt": "The Gardens, photograph 10"
+   },
+   {
+    "src": "assets/img/gardens/11.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "The Gardens, photograph 11"
+   },
+   {
+    "src": "assets/img/gardens/12.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "The Gardens, photograph 12"
+   }
+  ]
+ },
+ {
+  "slug": "atrium",
+  "name": "The Atrium",
+  "hero": "assets/img/venue/09.webp",
+  "hero_alt": "The Atrium set for a ceremony beneath its glass skylight",
+  "cover": "assets/img/venue/03.webp",
+  "cover_alt": "A ceremony in the Atrium: guests on both sides of a white aisle under the skylight",
+  "tally": {
+   "size": "50 ft skylight",
+   "guests": null,
+   "where": "Upstairs"
+  },
+  "summary": "Upstairs at Crystal Plaza is The Atrium, our multi-purpose and contemporary event space, beneath an unobstructed fifty-foot skylight.",
+  "body": [
+   "Upstairs at the Crystal Plaza is The Atrium, our multi-purpose and contemporary event space. Here you’ll find white and silver Italian hardwood flooring, an unobstructed fifty foot skylight, and stunning crystal chandeliers.",
+   "It’s perfect for ceremonies, corporate events, cocktail hours, after-parties, and more."
+  ],
+  "images": [
+   {
+    "src": "assets/img/venue/03.webp",
+    "w": 1000,
+    "h": 667,
+    "alt": "The Atrium, photograph 1"
+   },
+   {
+    "src": "assets/img/venue/09.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "The Atrium, photograph 2"
+   },
+   {
+    "src": "assets/img/home/13.webp",
+    "w": 800,
+    "h": 1200,
+    "alt": "The Atrium, photograph 3"
+   },
+   {
+    "src": "assets/img/gallery/10.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "The Atrium, photograph 4"
+   },
+   {
+    "src": "assets/img/gallery/21.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "The Atrium, photograph 5"
+   },
+   {
+    "src": "assets/img/gallery/32.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "The Atrium, photograph 6"
+   }
+  ]
+ },
+ {
+  "slug": "living-room",
+  "name": "The Living Room",
+  "hero": "assets/img/living-room/10.webp",
+  "hero_alt": "The Living Room opening onto a terrace beneath hanging greenery and a crystal chandelier",
+  "cover": "assets/img/venue/04.webp",
+  "cover_alt": "The covered garden patio off the Living Room, hung with greenery and a chandelier",
+  "tally": {
+   "size": null,
+   "guests": "350",
+   "where": "Off the main entrance"
+  },
+  "summary": "Just off the main entrance sits The Living Room. This stately cocktail area accommodates up to 350 guests, with a large wooden bar and a fireplace at its center.",
+  "body": [
+   "Just off the main entrance sits The Living Room. This stately cocktail area accommodates up to 350 guests and features recently renovated bright charcoal hardwood floors, a large wooden bar, various cocktail tables, and a fireplace at its center. It also encompasses an adjoining covered indoor-outdoor garden patio space separated by sliding glass doors.",
+   "For everything from a wedding cocktail reception and corporate holiday party to a seated-dinner affair or an anniversary soiree, The Living Room embraces guests with comfort and ease."
+  ],
+  "images": [
+   {
+    "src": "assets/img/living-room/01.webp",
+    "w": 724,
+    "h": 1086,
+    "alt": "The Living Room, photograph 1"
+   },
+   {
+    "src": "assets/img/living-room/02.webp",
+    "w": 724,
+    "h": 1086,
+    "alt": "The Living Room, photograph 2"
+   },
+   {
+    "src": "assets/img/living-room/03.webp",
+    "w": 1500,
+    "h": 1875,
+    "alt": "The Living Room, photograph 3"
+   },
+   {
+    "src": "assets/img/living-room/04.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "The Living Room, photograph 4"
+   },
+   {
+    "src": "assets/img/living-room/05.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "The Living Room, photograph 5"
+   },
+   {
+    "src": "assets/img/living-room/06.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "The Living Room, photograph 6"
+   },
+   {
+    "src": "assets/img/living-room/07.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "The Living Room, photograph 7"
+   },
+   {
+    "src": "assets/img/living-room/08.webp",
+    "w": 1087,
+    "h": 723,
+    "alt": "The Living Room, photograph 8"
+   },
+   {
+    "src": "assets/img/living-room/09.webp",
+    "w": 768,
+    "h": 1024,
+    "alt": "The Living Room, photograph 9"
+   },
+   {
+    "src": "assets/img/living-room/10.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "The Living Room, photograph 10"
+   }
+  ]
+ },
+ {
+  "slug": "penthouse",
+  "name": "The Penthouse",
+  "hero": "assets/img/penthouse/01.webp",
+  "hero_alt": "The Penthouse suite",
+  "cover": "assets/img/venue/06.webp",
+  "cover_alt": "The white lounge of the Penthouse suite with curved sofas",
+  "tally": {
+   "size": "3,000 sq ft",
+   "guests": null,
+   "where": "Second level"
+  },
+  "summary": "The Penthouse, on the second level, is a 3,000 sq. ft. private suite with everything you need to get ready for your big day.",
+  "body": [
+   "The Penthouse, located on the second level of Crystal Plaza, is a 3,000 sq. ft. private suite dream.",
+   "It offers everything you need to get ready for your big day, including a salon area stocked with manicure stations and makeup chairs to a lounge area with a full bar and wardrobes."
+  ],
+  "images": [
+   {
+    "src": "assets/img/penthouse/01.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "The Penthouse, photograph 1"
+   },
+   {
+    "src": "assets/img/penthouse/02.webp",
+    "w": 1077,
+    "h": 729,
+    "alt": "The Penthouse, photograph 2"
+   },
+   {
+    "src": "assets/img/penthouse/03.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "The Penthouse, photograph 3"
+   },
+   {
+    "src": "assets/img/penthouse/04.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "The Penthouse, photograph 4"
+   },
+   {
+    "src": "assets/img/penthouse/05.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "The Penthouse, photograph 5"
+   },
+   {
+    "src": "assets/img/penthouse/06.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "The Penthouse, photograph 6"
+   },
+   {
+    "src": "assets/img/penthouse/07.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "The Penthouse, photograph 7"
+   },
+   {
+    "src": "assets/img/penthouse/08.webp",
+    "w": 1500,
+    "h": 998,
+    "alt": "The Penthouse, photograph 8"
+   },
+   {
+    "src": "assets/img/penthouse/09.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "The Penthouse, photograph 9"
+   },
+   {
+    "src": "assets/img/penthouse/10.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "The Penthouse, photograph 10"
+   },
+   {
+    "src": "assets/img/penthouse/11.webp",
+    "w": 724,
+    "h": 1086,
+    "alt": "The Penthouse, photograph 11"
+   },
+   {
+    "src": "assets/img/penthouse/12.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "The Penthouse, photograph 12"
+   }
+  ]
+ },
+ {
+  "slug": "vault",
+  "name": "The Vault",
+  "hero": "assets/img/vault/03.webp",
+  "hero_alt": "The Vault lounge",
+  "cover": "assets/img/venue/05.webp",
+  "cover_alt": "The Vault: leather club chairs, a bar and a pool table beneath a starburst chandelier",
+  "tally": {
+   "size": null,
+   "guests": null,
+   "where": "Sub-level"
+  },
+  "summary": "Located on the sub-level, The Vault is ideal for pre-event activities and private small functions, with the VIP treatment.",
+  "body": [
+   "Located on the sub-level of Crystal Plaza, The Vault is ideal for pre-event activities and private small functions.",
+   "Here you’ll receive the VIP treatment and have access to amenities like a golf simulator, barbershop, punching bag, pool table, wine cellar, ventilation for cigars, TVs, restrooms, and so much more."
+  ],
+  "images": [
+   {
+    "src": "assets/img/vault/01.webp",
+    "w": 724,
+    "h": 1086,
+    "alt": "The Vault, photograph 1"
+   },
+   {
+    "src": "assets/img/vault/02.webp",
+    "w": 1500,
+    "h": 1875,
+    "alt": "The Vault, photograph 2"
+   },
+   {
+    "src": "assets/img/vault/03.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "The Vault, photograph 3"
+   },
+   {
+    "src": "assets/img/vault/04.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "The Vault, photograph 4"
+   },
+   {
+    "src": "assets/img/vault/05.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "The Vault, photograph 5"
+   },
+   {
+    "src": "assets/img/vault/06.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "The Vault, photograph 6"
+   },
+   {
+    "src": "assets/img/vault/07.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "The Vault, photograph 7"
+   },
+   {
+    "src": "assets/img/vault/08.webp",
+    "w": 724,
+    "h": 1086,
+    "alt": "The Vault, photograph 8"
+   },
+   {
+    "src": "assets/img/vault/09.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "The Vault, photograph 9"
+   },
+   {
+    "src": "assets/img/vault/10.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "The Vault, photograph 10"
+   },
+   {
+    "src": "assets/img/vault/11.webp",
+    "w": 1086,
+    "h": 724,
+    "alt": "The Vault, photograph 11"
+   },
+   {
+    "src": "assets/img/vault/12.webp",
+    "w": 1086,
+    "h": 723,
+    "alt": "The Vault, photograph 12"
+   }
+  ]
+ }
+]

@@ -1,0 +1,4 @@
+Bodoni Moda (c) The Bodoni Moda Project Authors (github.com/indestructible-type/Bodoni)
+Jost (c) The Jost Project Authors (github.com/indestructible-type/Jost)
+Both licensed under the SIL Open Font License, Version 1.1: https://openfontlicense.org
+Downloaded from Google Fonts (latin subset, variable).
